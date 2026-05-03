@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="showUser(); showDashboardProperties();">
+
+<div class="navbar">
+    <div><b>Dashboard</b></div>
+    <div>
+        <a href="add.html">Add Property</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>Welcome, <span id="username"></span> 👋</h1>
+    <p>Here are available properties</p>
+</div>
+
+<div id="dashboardList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
